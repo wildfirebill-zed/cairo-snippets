@@ -1,0 +1,8 @@
+id = "cairo-snippets"
+name = "Cairo Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "Snippets for Cairo."
+repository = "https://github.com/example/cairo-snippets"
+snippets = ['./snippets/cairo.json']
